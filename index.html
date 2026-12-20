@@ -123,11 +123,11 @@
     <footer>本页仅用于官方入口导航与地址通知</footer>
   </main>
   <script>
-    const CONFIG = {"updated": "2026-12-20", "email": "yscrdj@gmail.com", "links": [{"name": "最新主入口（推荐）", "url": "https://ydws.zauveim.xyz/", "primary": true}], "permanent": ["https://yscrdj.pages.dev/", "https://yscrdj.github.io/"], "relays": ["https://ozwsl.my/"]};
+    const CONFIG = {"updated": "2026-12-20", "emailUser": "yscrdj", "emailDomain": "gmail.com", "links": [{"name": "最新主入口（推荐）", "url": "https://ydws.zauveim.xyz/", "primary": true}], "permanent": ["https://yscrdj.pages.dev/", "https://yscrdj.github.io/"], "relays": ["https://ozwsl.my/"]};
     const list = document.getElementById('links');
     const toast = document.getElementById('toast');
     document.getElementById('updated').textContent = '最近更新：' + CONFIG.updated;
-    document.getElementById('email').textContent = CONFIG.email;
+    document.getElementById('email').textContent = CONFIG.emailUser + '@' + CONFIG.emailDomain;
     for (const item of CONFIG.links) {
       const a = document.createElement('a');
       a.className = 'item' + (item.primary ? ' primary' : '');
@@ -151,7 +151,7 @@
         document.execCommand('copy'); ta.remove(); showToast(okMsg);
       }
     }
-    document.getElementById('copyEmail').addEventListener('click', () => copy(CONFIG.email, '已复制邮箱：' + CONFIG.email));
+    document.getElementById('copyEmail').addEventListener('click', () => { const em = CONFIG.emailUser + '@' + CONFIG.emailDomain; copy(em, '已复制邮箱：' + em); });
     document.getElementById('copyPage').addEventListener('click', () => copy(location.href, '已复制发布页地址'));
     function mountUrlList(el, urls, okMsg) {
       for (const url of (urls || [])) {
