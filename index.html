@@ -26,119 +26,48 @@
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
       -webkit-font-smoothing: antialiased;
     }
-    body {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 28px 16px;
-    }
+    body { display: flex; align-items: center; justify-content: center; padding: 28px 16px; }
     .wrap {
-      width: 100%;
-      max-width: 440px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 28px 22px 24px;
-      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48);
+      width: 100%; max-width: 440px; background: var(--card);
+      border: 1px solid var(--border); border-radius: 22px;
+      padding: 28px 22px 24px; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48);
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 18px;
-    }
+    .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
     .mark {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
+      width: 42px; height: 42px; border-radius: 12px;
       background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
-      display: grid;
-      place-items: center;
-      font-size: 20px;
-      font-weight: 700;
-      color: #fff;
-      flex: none;
+      display: grid; place-items: center; font-size: 20px; font-weight: 700; color: #fff; flex: none;
     }
-    h1 {
-      margin: 0;
-      font-size: 20px;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-    }
-    .sub {
-      margin: 3px 0 0;
-      font-size: 12px;
-      color: var(--muted);
-    }
+    h1 { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: 0.4px; }
+    .sub { margin: 3px 0 0; font-size: 12px; color: var(--muted); }
     .tip {
-      margin: 0 0 20px;
-      padding: 10px 12px;
-      border-radius: 12px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.07);
-      font-size: 13px;
-      line-height: 1.55;
-      color: #d9cfd4;
+      margin: 0 0 20px; padding: 10px 12px; border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.07);
+      font-size: 13px; line-height: 1.55; color: #d9cfd4;
     }
-    .list {
-      display: grid;
-      gap: 10px;
-      margin-bottom: 18px;
-    }
+    .list { display: grid; gap: 10px; margin-bottom: 18px; }
     .item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 13px 14px;
-      border-radius: 14px;
-      background: rgba(255, 255, 255, 0.045);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      text-decoration: none;
-      color: inherit;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 13px 14px; border-radius: 14px; background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.08); text-decoration: none; color: inherit;
       transition: transform .15s ease, border-color .15s ease, background .15s ease;
     }
-    .item:hover {
-      border-color: rgba(255, 163, 126, 0.45);
-      background: rgba(255, 255, 255, 0.075);
-    }
+    .item:hover { border-color: rgba(255, 163, 126, 0.45); background: rgba(255, 255, 255, 0.075); }
     .item:active { transform: scale(0.99); }
-    .item.primary {
-      background: linear-gradient(95deg, var(--accent-1), var(--accent-2));
-      border-color: transparent;
-      color: #fff;
-    }
+    .item.primary { background: linear-gradient(95deg, var(--accent-1), var(--accent-2)); border-color: transparent; color: #fff; }
     .item .meta { min-width: 0; }
-    .item .name {
-      display: block;
-      font-size: 15px;
-      font-weight: 600;
-    }
+    .item .name { display: block; font-size: 15px; font-weight: 600; }
     .item .url {
-      display: block;
-      margin-top: 2px;
-      font-size: 12px;
-      opacity: 0.86;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
+      display: block; margin-top: 2px; font-size: 12px; opacity: 0.86;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
     }
     .item .go {
-      font-size: 13px;
-      font-weight: 600;
-      flex: none;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: rgba(0, 0, 0, 0.22);
+      font-size: 13px; font-weight: 600; flex: none;
+      padding: 6px 12px; border-radius: 999px; background: rgba(0, 0, 0, 0.22);
     }
     .box {
-      padding: 14px;
-      border-radius: 14px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px dashed rgba(255, 255, 255, 0.14);
-      font-size: 13px;
-      line-height: 1.6;
-      color: var(--muted);
+      padding: 14px; border-radius: 14px; background: rgba(255, 255, 255, 0.03);
+      border: 1px dashed rgba(255, 255, 255, 0.14); font-size: 13px; line-height: 1.6; color: var(--muted);
     }
     .box strong { color: var(--text); font-weight: 600; }
     .box + .box { margin-top: 10px; }
@@ -154,36 +83,15 @@
     }
     .perm-row a:hover { color: var(--accent-1); }
     .perm-row button { padding: 4px 10px; font-size: 11px; flex: none; }
-    .actions {
-      display: flex;
-      gap: 8px;
-      margin-top: 10px;
-      flex-wrap: wrap;
-    }
+    .actions { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
     button {
-      appearance: none;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text);
-      border-radius: 999px;
-      padding: 7px 14px;
-      font-size: 12px;
-      cursor: pointer;
+      appearance: none; border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.06); color: var(--text);
+      border-radius: 999px; padding: 7px 14px; font-size: 12px; cursor: pointer;
     }
     button:active { transform: scale(0.97); }
-    .toast {
-      min-height: 18px;
-      margin: 12px 0 0;
-      text-align: center;
-      font-size: 12px;
-      color: var(--accent-1);
-    }
-    footer {
-      margin-top: 8px;
-      text-align: center;
-      font-size: 11px;
-      color: #7b6f76;
-    }
+    .toast { min-height: 18px; margin: 12px 0 0; text-align: center; font-size: 12px; color: var(--accent-1); }
+    footer { margin-top: 8px; text-align: center; font-size: 11px; color: #7b6f76; }
   </style>
 </head>
 <body>
@@ -195,11 +103,8 @@
         <p class="sub" id="updated"></p>
       </div>
     </div>
-
     <p class="tip">建议将本页 <strong>收藏到浏览器书签</strong>，以后如遇入口无法打开，可回到本页或发邮件获取最新地址。</p>
-
     <div class="list" id="links"></div>
-
     <div class="box">
       <div><strong>防失联邮箱：</strong><span id="email"></span></div>
       <div>发送任意内容（如「获取地址」）即可自动回复最新入口。</div>
@@ -208,96 +113,54 @@
         <button type="button" id="copyPage">复制本发布页</button>
       </div>
     </div>
-
     <div class="box">
       <div><strong>永久发布页（建议全部收藏）：</strong></div>
       <div class="perm-list" id="permList"></div>
       <div style="margin-top:10px"><strong>备用中转页：</strong></div>
       <div class="perm-list" id="relayList"></div>
     </div>
-
     <p class="toast" id="toast" role="status"></p>
     <footer>本页仅用于官方入口导航与地址通知</footer>
   </main>
-
   <script>
-    // ====== 以后换域名只改这里（同时更新同目录 latest-url.txt）======
-    const CONFIG = {
-      updated: '2026-12-20',
-      email: 'yscrdj@gmail.com',
-      links: [
-        { name: '最新主入口（推荐）', url: 'https://ydws.zauveim.xyz/', primary: true },
-        // 如需公开展示备用入口，取消下面注释并填好地址：
-        // { name: '备用入口 1', url: 'https://example.com/' },
-      ],
-      permanent: [
-        'https://yscrdj.pages.dev/',
-        'https://yscrdj.github.io/',
-      ],
-      relays: [
-        'https://ozwsl.my/',
-      ],
-    };
-
+    const CONFIG = {"updated": "2026-12-20", "email": "yscrdj@gmail.com", "links": [{"name": "最新主入口（推荐）", "url": "https://ydws.zauveim.xyz/", "primary": true}], "permanent": ["https://yscrdj.pages.dev/", "https://yscrdj.github.io/"], "relays": ["https://ozwsl.my/"]};
     const list = document.getElementById('links');
     const toast = document.getElementById('toast');
     document.getElementById('updated').textContent = '最近更新：' + CONFIG.updated;
     document.getElementById('email').textContent = CONFIG.email;
-
     for (const item of CONFIG.links) {
       const a = document.createElement('a');
       a.className = 'item' + (item.primary ? ' primary' : '');
       a.href = item.url;
       a.rel = 'noopener noreferrer';
-      a.innerHTML =
-        '<span class="meta">' +
-          '<span class="name"></span>' +
-          '<span class="url"></span>' +
-        '</span>' +
-        '<span class="go">进入 →</span>';
+      a.innerHTML = '<span class="meta"><span class="name"></span><span class="url"></span></span><span class="go">进入 →</span>';
       a.querySelector('.name').textContent = item.name;
       a.querySelector('.url').textContent = item.url.replace(/^https?:\/\//, '').replace(/\/$/, '');
       list.append(a);
     }
-
     function showToast(msg) {
       toast.textContent = msg;
       clearTimeout(showToast.timer);
       showToast.timer = setTimeout(() => { toast.textContent = ''; }, 2000);
     }
-
     async function copy(text, okMsg) {
-      try {
-        await navigator.clipboard.writeText(text);
-        showToast(okMsg);
-      } catch {
+      try { await navigator.clipboard.writeText(text); showToast(okMsg); }
+      catch {
         const ta = document.createElement('textarea');
-        ta.value = text;
-        document.body.append(ta);
-        ta.select();
-        document.execCommand('copy');
-        ta.remove();
-        showToast(okMsg);
+        ta.value = text; document.body.append(ta); ta.select();
+        document.execCommand('copy'); ta.remove(); showToast(okMsg);
       }
     }
-
     document.getElementById('copyEmail').addEventListener('click', () => copy(CONFIG.email, '已复制邮箱：' + CONFIG.email));
     document.getElementById('copyPage').addEventListener('click', () => copy(location.href, '已复制发布页地址'));
-
     function mountUrlList(el, urls, okMsg) {
       for (const url of (urls || [])) {
-        const row = document.createElement('div');
-        row.className = 'perm-row';
-        const a = document.createElement('a');
-        a.href = url;
-        a.rel = 'noopener noreferrer';
+        const row = document.createElement('div'); row.className = 'perm-row';
+        const a = document.createElement('a'); a.href = url; a.rel = 'noopener noreferrer';
         a.textContent = url.replace(/\/$/, '');
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.textContent = '复制';
+        const btn = document.createElement('button'); btn.type = 'button'; btn.textContent = '复制';
         btn.addEventListener('click', () => copy(url, okMsg));
-        row.append(a, btn);
-        el.append(row);
+        row.append(a, btn); el.append(row);
       }
     }
     mountUrlList(document.getElementById('permList'), CONFIG.permanent, '已复制永久发布页');
