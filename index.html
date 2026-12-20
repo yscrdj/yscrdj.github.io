@@ -141,6 +141,19 @@
       color: var(--muted);
     }
     .box strong { color: var(--text); font-weight: 600; }
+    .box + .box { margin-top: 10px; }
+    .perm-list { display: grid; gap: 6px; margin-top: 8px; }
+    .perm-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 7px 10px; border-radius: 10px;
+      background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .perm-row a {
+      color: var(--text); text-decoration: none; font-size: 12px;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0;
+    }
+    .perm-row a:hover { color: var(--accent-1); }
+    .perm-row button { padding: 4px 10px; font-size: 11px; flex: none; }
     .actions {
       display: flex;
       gap: 8px;
@@ -196,6 +209,13 @@
       </div>
     </div>
 
+    <div class="box">
+      <div><strong>永久发布页（建议全部收藏）：</strong></div>
+      <div class="perm-list" id="permList"></div>
+      <div style="margin-top:10px"><strong>备用中转页：</strong></div>
+      <div class="perm-list" id="relayList"></div>
+    </div>
+
     <p class="toast" id="toast" role="status"></p>
     <footer>本页仅用于官方入口导航与地址通知</footer>
   </main>
@@ -209,6 +229,13 @@
         { name: '最新主入口（推荐）', url: 'https://ydws.zauveim.xyz/', primary: true },
         // 如需公开展示备用入口，取消下面注释并填好地址：
         // { name: '备用入口 1', url: 'https://example.com/' },
+      ],
+      permanent: [
+        'https://yscrdj.pages.dev/',
+        'https://yscrdj.github.io/',
+      ],
+      relays: [
+        'https://ozwsl.my/',
       ],
     };
 
@@ -256,6 +283,25 @@
 
     document.getElementById('copyEmail').addEventListener('click', () => copy(CONFIG.email, '已复制邮箱：' + CONFIG.email));
     document.getElementById('copyPage').addEventListener('click', () => copy(location.href, '已复制发布页地址'));
+
+    function mountUrlList(el, urls, okMsg) {
+      for (const url of (urls || [])) {
+        const row = document.createElement('div');
+        row.className = 'perm-row';
+        const a = document.createElement('a');
+        a.href = url;
+        a.rel = 'noopener noreferrer';
+        a.textContent = url.replace(/\/$/, '');
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = '复制';
+        btn.addEventListener('click', () => copy(url, okMsg));
+        row.append(a, btn);
+        el.append(row);
+      }
+    }
+    mountUrlList(document.getElementById('permList'), CONFIG.permanent, '已复制永久发布页');
+    mountUrlList(document.getElementById('relayList'), CONFIG.relays, '已复制备用中转页');
   </script>
 </body>
 </html>
